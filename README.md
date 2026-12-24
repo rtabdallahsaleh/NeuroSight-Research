@@ -4,6 +4,8 @@
 
 NeuroSight is a research-oriented deep learning framework for automated brain tumor classification using magnetic resonance imaging (MRI).
 
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25586714.svg)](https://doi.org/10.5281/zenodo.25586714)
+
 The framework consists of two stages:
 
 - Stage 1: EfficientNetB1 for binary tumor detection.
