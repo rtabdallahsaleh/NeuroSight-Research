@@ -104,7 +104,7 @@ https://huggingface.co/datasets/MedOtter/Mindboggle-101
 
 Distribution repository:
 
-https://huggingface.co/datasets/MedOtter/Pituitary\_tumor
+https://huggingface.co/datasets/MedOtter/Pituitary_tumor
 
 
 
@@ -147,3 +147,6 @@ Third-party dataset permissions remain subject to verification. Inclusion of a d
 
 
 NeuroSight is intended exclusively for academic and research purposes and is not intended for clinical diagnosis.
+
+
+
