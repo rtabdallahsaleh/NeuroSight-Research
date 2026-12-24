@@ -236,7 +236,7 @@ Third-party datasets remain subject to their respective licenses and access cond
 
 
 
-A software license will be specified following confirmation of author and institutional permissions. No additional redistribution rights are granted by this README.
+The NeuroSight source code and associated documentation are released under the MIT License. See the LICENSE file for details. This license does not extend to third-party datasets, MRI images, trained model weights, restricted manifests, or individual prediction records.
 
 
 
